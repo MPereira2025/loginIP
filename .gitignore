@@ -1,0 +1,9 @@
+# Ignorar configuraciones específicas de NetBeans
+nbproject/private/
+
+# Ignorar carpetas de compilación
+build/
+dist/
+
+# Ignorar archivos de conexión real
+src/main/resources/META-INF/persistence.xml

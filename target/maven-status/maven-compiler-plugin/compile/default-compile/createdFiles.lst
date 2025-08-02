@@ -1,0 +1,14 @@
+com\mycompany\loginip\Persistencia\exceptions\PreexistingEntityException.class
+com\mycompany\loginip\GUI\Principal$1.class
+com\mycompany\loginip\Persistencia\exceptions\IllegalOrphanException.class
+com\mycompany\loginip\GUI\Principal$2.class
+com\mycompany\loginip\Persistencia\UserJpaController.class
+com\mycompany\loginip\Logica\User.class
+com\mycompany\loginip\Persistencia\ControladoraPersistencia.class
+com\mycompany\loginip\Persistencia\exceptions\NonexistentEntityException.class
+com\mycompany\loginip\GUI\Menu.class
+com\mycompany\loginip\Logica\User_.class
+com\mycompany\loginip\LoginIP.class
+com\mycompany\loginip\Logica\Controladora.class
+com\mycompany\loginip\GUI\Principal.class
+com\mycompany\loginip\GUI\Menu$1.class
